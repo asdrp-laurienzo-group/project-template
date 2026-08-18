@@ -1,0 +1,40 @@
+name: "🚧 Blocker"
+description: "I'm stuck and need help to make progress"
+title: "[blocker] "
+labels: ["blocker"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What I'm trying to do
+      description: The goal, not the error — one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens instead
+      description: >
+        Error message, wrong output, divergence plot — paste the actual thing.
+        Link the exact notebook/script and commit if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What I've already tried
+      description: >
+        At least one real attempt before opening a blocker. "Googled the error,
+        found X, didn't apply because Y" counts.
+    validations:
+      required: true
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: How stuck am I?
+      options:
+        - "Fully blocked — can't make progress on anything until resolved"
+        - "Blocked on this thread — working on something else meanwhile"
+        - "Slowed down — have a workaround but it's bad"
+    validations:
+      required: true

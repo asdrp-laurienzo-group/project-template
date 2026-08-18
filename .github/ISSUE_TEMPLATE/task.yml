@@ -1,0 +1,24 @@
+name: "🔨 Task"
+description: "A concrete piece of work someone can pick up"
+title: ""
+labels: ["task"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to happen
+      description: Specific enough that someone else could do it.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+      description: "How do we know it's finished? A merged PR that…? A plot showing…?"
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Sub-question / area
+      description: Whose experiments dir, or which part of podlib, does this touch?

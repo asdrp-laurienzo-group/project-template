@@ -1,0 +1,19 @@
+name: "❓ Question"
+description: "Conceptual or planning question — not blocking, just want input"
+title: "[q] "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: >
+        Physics, math, methods, or direction — anything you'd otherwise save
+        for a meeting. Async answers free up meeting time for the hard stuff.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context / what I think so far
+      description: Your current best guess and why. It's fine to be wrong here.

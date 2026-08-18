@@ -1,0 +1,53 @@
+# --- Data / large files (see data/README.md) ---
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.ovf
+*.vtk
+*.vti
+*.mat
+*.pkl
+*.ckpt
+*.parquet
+*.zarr
+data/**
+!data/README.md
+# Small reference datasets are OK — force-add deliberately:
+#   git add -f data/small_reference.csv
+
+# Experiment outputs that get large — keep small pngs/csvs, regenerate the rest
+experiments/**/checkpoints/
+experiments/**/raw/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- LaTeX / Typst build artifacts (commit the final submitted PDF deliberately) ---
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Environments & secrets ---
+.env
+*.key

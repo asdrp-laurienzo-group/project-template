@@ -1,0 +1,10 @@
+# Every parameter of this run lives here. To try different parameters,
+# make a new dated experiment folder with a new config — don't mutate this one.
+L: 16              # lattice is L x L
+temps:             # temperatures to sweep (J = k_B = 1; T_c ≈ 2.269)
+  start: 1.5
+  stop: 3.2
+  num: 12
+sweeps: 600        # measurement sweeps per temperature
+burn_in: 200       # equilibration sweeps discarded before measuring
+seed: 0

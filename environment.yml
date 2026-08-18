@@ -1,0 +1,22 @@
+# One shared environment per pod. After `conda activate pod`, run
+# `pip install -e .` from the repo root so `import podlib` works everywhere.
+# Add every package the pod's code imports and commit the change —
+# this file is how others (and the cluster) run your code.
+name: pod
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - jupyterlab
+  - pyyaml
+  - pytest
+  - pip
+  # - sympy          # symbolic math
+  # - numba          # JIT for hot loops
+  # - h5py           # HDF5 output
+  # - pip:
+  #   - some-pip-only-package

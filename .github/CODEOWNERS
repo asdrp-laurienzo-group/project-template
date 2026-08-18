@@ -1,0 +1,8 @@
+# The pod lead auto-reviews everything. Uncomment and set the lead's handle
+# after stamping this template (see TEMPLATE-SETUP.md):
+#
+# * @lead-github-handle
+#
+# The PI reviews the lead's PRs — GitHub can't express "reviewer of the
+# reviewer" here, so that one is a norm, not a rule: leads request review
+# from the PI on their own PRs.
